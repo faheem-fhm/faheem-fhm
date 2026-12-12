@@ -24,7 +24,7 @@ Aspiring AI/ML Engineer and Data Analyst with strong hands-on expertise in **Mac
 
 - 🎓 **Education:** B.Tech in Artificial Intelligence and Data Science at Dhaanish Chennai College of Engineering (CGPA: 8.36 till 5th sem)
 - 💼 **Internships:** 
-  - **Data Analytics Intern** at *Novitech R&D Pvt Ltd* (Sep 2024 – Nov 2024)
+  - **AI Intern** at *Novitech R&D Pvt Ltd* (Sep 2024 – Nov 2024)
   - **Data Science Intern** at *NSIC Technical Service Centre* (Jan 2025)
 - ⚡ **Specializations:** Predictive Modeling, Neural Networks (ANN/CNN/RNN/LSTM), Computer Vision (EfficientNetB0, OpenCV), Power BI DAX & KPI Dashboards, NLP Resume & Text Analytics.
 
